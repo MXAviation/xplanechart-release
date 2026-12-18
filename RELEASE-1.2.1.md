@@ -7,8 +7,12 @@
 - **版本**：v1.2.1（Electron Universal：Intel x86_64 + Apple Silicon arm64）
 - **安装包**：`XPlaneChart-1.2.1-universal.dmg`
 - **SHA-256**：`4954233aeb67ae89daac29cf3ff77662a2b70f5ad4eacd62a23b3ed89689b8dc`
-- **插件包**：`XPlaneChart-Plugin-1.0.0.xpl`（XPlaneChart Bridge 1.0.0，Universal）
-- **插件 SHA-256**：`cd5883fd52587c38ee3db63e89b215429aabf1030fd9dcf1769eff90b9fd041a`
+- **插件包**：`XPlaneChart-Plugin-1.0.0.zip`（XPlaneChart Bridge 1.0.0，Universal；解压后为 `XPlaneChart/mac_x64/XPlaneChart.xpl` 与 `XPlaneChart/VERSION`）
+- **插件包 SHA-256**：`4375ce01097c4c3bb7f08e6ea6b2136a7ff671fd78d49982850c529526803fcb`
+- **插件二进制 SHA-256**（`mac_x64/XPlaneChart.xpl`）：`cd5883fd52587c38ee3db63e89b215429aabf1030fd9dcf1769eff90b9fd041a`
+- **用户手册（2026-12-18 修订，适用于 v1.2.1）**：
+  - 中文：`User-Manual-CN.pdf`（SHA-256 `c4164df6322625c7b3214b5e71f70d225748aa4b94ee481d599e13aa3e5789ae`）
+  - English：`User-Manual-EN.pdf`（SHA-256 `2a6f0834812504fd8fba54668f7031d57caaa95fc239c7b33cf9f88d72f52384`）
 - **临时签名**：ad-hoc（`codesign --sign - --timestamp=none`）；不包含 Developer ID、团队标识、证书或个人机器信息，未做 Apple 公证。
 
 ## 1.2.1 新增功能完整清单
@@ -41,6 +45,8 @@
   - 独立端口避开 X-Plane 自用的 49001，**无需修改 X-Plane 网络设置**。
   - 插件心跳 `XPCB` 仅用于识别插件存活，不伪造飞行数据；未进入飞行或未连接时应用保持「未连接」。
 - 未检测到 X-Plane 目录时弹目录选择，不静默失败。
+- 插件也单独打包为 `XPlaneChart-Plugin-1.0.0.zip` 供手动下载；内含 `XPlaneChart/VERSION` 与 `XPlaneChart/mac_x64/XPlaneChart.xpl`，解压到 `<X-Plane 12>/Resources/plugins/` 即可，或继续使用软件内一键安装。
+- 插件源码与二进制均通过隐私检查：不含个人路径、用户名、设备名、邮箱、令牌或证书信息；仅链接 `XPLM.framework` 与 `libSystem.B.dylib`。
 
 ### 4. 全球机场适配（保持原有加载逻辑）
 
@@ -75,6 +81,15 @@
   - 生成仅包含应用与 Applications 链接的 DMG，并对 DMG 做 ad-hoc 签名。
 - 临时签名不关联 Apple 账号、团队 ID、证书或设备标识；正式分发仍建议使用 Developer ID 签名与公证。
 
+### 7. 用户手册同步更新
+
+- 中英文用户手册升级到 2026-12-18 修订版（适用版本 v1.2.1），封面与内容按 1.2.1 重写：
+  - 新增「首次启动：欢迎页」：开发者、语言选择、手动 / 插件两种连接方式与不重复弹出说明。
+  - 第 3 章新增「切换界面语言」「检查与安装更新」（自动检查、自动下载、插件自动更新、限流兜底）。
+  - 第 4 章重写为「手动 UDP / 插件模式」双通道：对比表、插件安装与修复、状态判定、端口表（新增 49010 插件专用端口说明）。
+  - 全球机场数据规模更新为 48,083 机场 / 15,587 跑道 / 8,270 导航台；FAQ、排障、附录 A 报文结构与术语表同步补充插件与三语说明。
+- 手册同时更新到本地仓库、私有源码仓与公开下载仓对应文件。
+
 ## 实测验证记录
 
 | 项目 | 结果 |
@@ -94,9 +109,10 @@
 1. 打开 DMG，将 `XPlaneChart.app` 拖入「Applications」。
 2. 首次启动在欢迎页选择语言与连接方式：
    - 手动连接：按页面教程设置 X-Plane 的 Network 选项。
-   - 插件模式：按提示自动安装插件并重启 X-Plane。
+   - 插件模式：按提示自动安装插件并重启 X-Plane（也可手动解压 `XPlaneChart-Plugin-1.0.0.zip` 到 `<X-Plane 12>/Resources/plugins/`）。
 3. 进入实际飞行后顶栏显示「已连接 X-Plane」即为正常。
 4. 之后可在「设置」中查看插件状态、切换更新设置或手动检查更新。
+5. 详细步骤见随附的中文 / 英文用户手册。
 
 ## English Summary
 
@@ -106,6 +122,7 @@
 - Global airport dataset: 48,083 airports, 15,587 runways, 8,270 navaids; original loading logic and APAC fallback preserved.
 - Update center + automatic updates: startup checks (every 6 h), auto-download app DMG to Downloads, auto-install plugin updates when X-Plane is closed; API rate-limit safe (Atom fallback).
 - Ad-hoc signed universal DMG; no personal certificate or machine binding.
+- Plug-in packaged as `XPlaneChart-Plugin-1.0.0.zip` (privacy-scanned); updated CN/EN user manuals (2026-12-18) cover all v1.2.1 features.
 
 ## 日本語概要
 
@@ -115,3 +132,4 @@
 - 世界の空港データ対応：48,083 空港、15,587 滑走路、8,270 航法援助施設。既存の読み込みロジックと APAC フォールバックを維持。
 - 起動時の自動更新確認（6 時間ごと）、アプリ DMG の自動ダウンロード、X-Plane 終了時のプラグイン自動更新、手動更新ボタン。
 - ユニバーサル DMG は ad-hoc 署名済み。個人証明書や端末固有情報には関連付けられていません。
+- プラグインは `XPlaneChart-Plugin-1.0.0.zip` として同梱・公開（プライバシー検査済み）。中国語・英語のユーザーマニュアルを v1.2.1 向けに改訂（2026-12-18）。

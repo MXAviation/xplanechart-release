@@ -18,10 +18,17 @@ X-Plane 12 联动航图桌面应用（macOS Universal：Intel x86_64 + Apple Sil
 - 本版本使用临时 ad-hoc 签名（不关联 Apple 账号、团队、证书或个人设备），未做 Apple 公证。
 - 仅供 X-Plane 12 飞行模拟参考，**不可用于真实飞行导航或任何实际航空运行**。
 
+### 插件包（可选）
+
+插件模式会自动安装 XPlaneChart Bridge，无需手动下载。也可以单独下载插件压缩包：
+
+- Release 资产或 `plugin/XPlaneChart-Plugin-1.0.0.zip`（Universal，含 `XPlaneChart/VERSION` 与 `XPlaneChart/mac_x64/XPlaneChart.xpl`）。
+- 手动安装：解压后把 `XPlaneChart` 文件夹复制到 `<X-Plane 12>/Resources/plugins/`，然后启动 X-Plane 12。
+
 ## 文档
 
 - [v1.2.1 更新说明 / Release Notes](RELEASE-1.2.1.md)
-- 用户手册（CN）：`docs/User-Manual-CN.pdf`
-- User Manual (EN): `docs/User-Manual-EN.pdf`
+- 用户手册（CN，2026-12-18 修订，适用 v1.2.1）：`docs/User-Manual-CN.pdf`
+- User Manual (EN, revised 2026-12-18 for v1.2.1): `docs/User-Manual-EN.pdf`
 
 > 源码仓库为私密：`MXAviation/XPlaneChart`（tag `v1.2.1`）
