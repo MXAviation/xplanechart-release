@@ -13,13 +13,10 @@ X-Plane 12 联动航图桌面应用（macOS Universal：Intel x86_64 + Apple Sil
 
 Release `v1.2.1` 提供：
 
-- 软件：`XPlaneChart-1.2.1-universal.dmg`（本版本使用临时 ad-hoc 签名，不关联 Apple 账号、团队、证书或个人设备，未做 Apple 公证）
+- 软件：`XPlaneChart-1.2.1-universal.dmg`（临时签名，首次打开如被系统拦截，请右键选择「打开」）
 - 插件压缩包：`XPlaneChart-Plugin-1.0.0.zip`（与仓库内 `plugin/XPlaneChart-Plugin-1.0.0.zip` 相同；解压后把 `XPlaneChart` 文件夹复制到 `<X-Plane 12>/Resources/plugins/`，或直接使用软件欢迎页 / 设置中的自动安装）
-- 用户手册（v1.2.1，2026-12-18 修订）：`User-Manual-CN-v1.2.1.pdf`、`User-Manual-EN-v1.2.1.pdf`
-- 用户手册（旧版，2026-12-11 第二版，保留）：`User-Manual-CN.pdf`、`User-Manual-EN.pdf`
+- 用户手册（2026-12-19 修订）：`User-Manual-CN.pdf`（中文）、`User-Manual-EN.pdf`（English）
 
 **安装**：打开 DMG，将 `XPlaneChart.app` 拖入「Applications」；首次启动按欢迎页选择界面语言与连接方式。
 
 > 仅供 X-Plane 12 飞行模拟参考，**不可用于真实飞行导航或任何实际航空运行**。
->
-> 源码与构建脚本位于私密仓库 `MXAviation/XPlaneChart`（tag `v1.2.1`）。
