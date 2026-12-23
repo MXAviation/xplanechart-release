@@ -1,22 +1,26 @@
-# XPlaneChart
+# AVIOR 星航（XPlaneChart）
 
-X-Plane 12 联动航图桌面应用（macOS Universal：Intel x86_64 + Apple Silicon arm64）。安装包、插件压缩包与用户手册均在 [Releases](../../releases) 页面。
+X-Plane 12 专业航图、飞行准备与滑行引导桌面应用（品牌名 **AVIOR 星航**，安装包与应用包名保持 `XPlaneChart` 以兼容既有安装与更新）。macOS Universal：Intel x86_64 + Apple Silicon arm64。安装包、插件压缩包与最新用户手册均在 [Releases](../../releases) 页面下载。
 
-- 最新版本：**v1.2.3**（大范围视图即时降载，缩放更流畅）
+- 最新版本：**v1.3.0**（配套 XPlaneChart Bridge 插件 **v1.1.0**）
 - 界面语言：**简体中文 / English / 日本語**
-- 连接方式：**手动 UDP** 或 **XPlaneChart Bridge 插件**（自动安装）
-- 机场数据：全球 **48,083** 个机场、**15,587** 条跑道、**8,270** 个导航台
-- 更新：启动时自动检查 GitHub（应用 DMG 自动下载、X-Plane 未运行时自动更新插件），设置内也保留手动检查
-- 首次启动：欢迎页显示开发者、语言选择、手动连接教程 / 插件自动安装
+- 机场数据：全球 **48,083** 个机场、**15,587** 条跑道、**8,270** 个导航台；地面滑行道与机位读取本机 `apt.dat` 离线绘制
+- 连接方式：手动 UDP 或 **XPlaneChart Bridge 插件**（支持自动安装；插件通信使用本机端口 49180 / 49181）
 
-## 下载
+## v1.3.0 更新要点
 
-Release `v1.2.3` 提供：
+- **滑行引导双向同步**：软件独立引导窗口、内嵌面板与游戏内插件图形窗口实时同步设定起飞跑道与停机位；支持按飞机位置自动识别机场或手动输入 ICAO；最优滑行路线计算、地图滑行路线绘制、剩余距离与下一转向提示；起飞离地后自动锁定起飞跑道。
+- **游戏内 HUD 与性能面板**：游戏画面中心上方常态化鼠标穿透引导条（下一航点距离或滑行转向）；游戏内窗口与软件同步显示剩余燃油、总燃油流量、剩余飞行时间与储备状态。
+- **通用性能与储备计算**：现场读取机模实时燃油与推力数据计算剩余飞行时间与最低/最终储备燃油，不预设机型油耗表，支持任意提供相关数据的机模。术语按航空标准表述（Endurance / Final Reserve）。
+- **飞行准备工作流**：左侧专业工作栏整合航路规划、航路高度剖面、客舱配载重心、起飞着陆性能与滑行引导；重做基于 X-Plane 官方 1101 航路规范的本地离线航路规划，支持航路文本/文件导入与航路自动取景绘制。
+- **品牌与界面**：启用 AVIOR 星航品牌与全新矢量图标，统一专业航空术语与深色航务界面排版。
 
-- 软件：`XPlaneChart-1.2.3-universal.dmg`（临时签名，首次打开如被系统拦截，请右键选择「打开」）
-- 插件压缩包：`XPlaneChart-Plugin-1.0.0.zip`（与仓库内 `plugin/XPlaneChart-Plugin-1.0.0.zip` 相同；解压后把 `XPlaneChart` 文件夹复制到 `<X-Plane 12>/Resources/plugins/`，或直接使用软件欢迎页 / 设置中的自动安装）
-- 用户手册（2026-12-19 修订，适用 v1.2.3）：`User-Manual-CN.pdf`（中文）、`User-Manual-EN.pdf`（English）
+## 下载（Release `v1.3.0`）
 
-**安装**：打开 DMG，将 `XPlaneChart.app` 拖入「Applications」；首次启动按欢迎页选择界面语言与连接方式。
+- 软件安装包：`XPlaneChart-1.3.0-universal.dmg`（临时签名，首次打开如被系统拦截，请右键选择「打开」）
+- 插件压缩包：`XPlaneChart-Plugin-1.1.0.zip`（解压后将 `XPlaneChart` 文件夹放入 `<X-Plane 12>/Resources/plugins/`，或使用软件内自动安装；安装后重启 X-Plane）
+- 最新用户手册：`User-Manual-CN.pdf`（中文）、`User-Manual-EN.pdf`（English），与仓库 `docs/` 内手册一致
+
+**安装**：打开 DMG，将 `XPlaneChart.app` 拖入「Applications」；首次启动按欢迎页选择语言与连接方式。
 
 > 仅供 X-Plane 12 飞行模拟参考，**不可用于真实飞行导航或任何实际航空运行**。
