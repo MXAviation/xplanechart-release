@@ -1,6 +1,6 @@
 # AVIOR（XPlaneChart）
 
-X-Plane 12 专业航图、飞行准备与滑行引导桌面应用，品牌名 **AVIOR**。macOS Universal（Intel x86_64 + Apple Silicon arm64）。安装包、游戏内插件包与最新版英文 / 日文 / 中文用户手册（PDF）均在 [Releases](https://github.com/MXAviation/xplanechart-release/releases/latest) 页面下载；仓库内只保留最新版本的手册与插件包。
+X-Plane 12 专业航图、飞行准备与滑行引导桌面应用，品牌名 **AVIOR**。macOS Universal（Intel x86_64 + Apple Silicon arm64）。安装包、游戏内插件包与最新版英文 / 日文 / 中文用户手册（PDF）均在 [Releases](https://github.com/MXAviation/xplanechart-release/releases/latest) 页面下载；仓库文件区只保留最新版本的手册 PDF 与全部版本插件包，全部历史安装包按版本存放在各自的 Release 页面。
 
 - 最新版本：**v1.3.1**（配套 XPlaneChart Bridge 插件 **v1.1.1**）
 - 界面语言：**全英文（English-only）**，按 Apple Human Interface Guidelines 设计的 macOS 原生深色工作区
@@ -26,6 +26,26 @@ X-Plane 12 专业航图、飞行准备与滑行引导桌面应用，品牌名 **
 | `User-Manual-EN.pdf` | 154,629 B | `a97dca95309f1f0d829c538929c0e66706a318b23c939414c8fbc3d6ec4fc019` |
 | `User-Manual-JA.pdf` | 141,465 B | `dd4ce181ae6db74b94cf8416e0d6bcaa9ad362ace238ea2f3dcc69526746e698` |
 | `User-Manual-CN.pdf` | 545,045 B | `3fd7e49be9994040847e18bc408fd0634d86a29dbaf219808ef4549a764a6a95` |
+
+## 全部历史版本下载
+
+安装包与插件按版本放在各自的 Release 页面；**本仓库文件区只保留最新版本（v1.3.1）的手册 PDF 与插件包**。
+
+| 版本 | 安装包 | 插件 | 手册 |
+| --- | --- | --- | --- |
+| v1.3.1（最新） | `AVIOR-1.3.1-universal.dmg` | `XPlaneChart-Plugin-1.1.1.zip` | EN / JA / CN PDF（本仓库文件区） |
+| v1.3.0 | `AVIOR-1.3.0-universal.dmg` | `XPlaneChart-Plugin-1.1.0.zip` | — |
+| v1.2.3 | `XPlaneChart-1.2.3-universal.dmg` | `XPlaneChart-Plugin-1.0.0.zip` | — |
+| v1.2.2 | `XPlaneChart-1.2.2-universal.dmg` | `XPlaneChart-Plugin-1.0.0.zip` | — |
+| v1.2.1 | `XPlaneChart-1.2.1-universal.dmg` | `XPlaneChart-Plugin-1.0.0.zip` | — |
+| v1.2.0 | `XPlaneChart-1.2.0-universal.dmg` | — | — |
+| v1.1.1 | `XPlaneChart-1.1.1-universal.dmg` | — | — |
+| v1.1.0 | `XPlaneChart-1.1.0-universal.dmg` | — | — |
+| v1.0.1 | `XPlaneChart-1.0.1-arm64.dmg` | — | — |
+| v1.0.0 | `XPlaneChart-1.0.0-arm64.dmg` | — | — |
+| swift-v1.2.0 | `XPlaneChart-Swift-1.2.0.dmg` | — | — |
+
+> 全部历史版本手册（PDF 与可编辑 Word）保存在私有源码仓 `MXAviation/XPlaneChart` 的 `docs/manuals/` 目录及其各版本 Release，不在本公开下载仓内。
 
 ## 安装与使用
 
